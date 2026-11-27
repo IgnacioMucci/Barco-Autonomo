@@ -41,10 +41,10 @@
 #include <AP_Mission/AP_Mission.h>
 #include <AP_Mission/AP_Mission_ChangeDetector.h>
 #include <AR_WPNav/AR_WPNav_OA.h>
-#include <AP_MKS_Servo42C/AP_MKS_Servo42C.h>
 #include <AP_OpticalFlow/AP_OpticalFlow.h>
 #include <AC_PrecLand/AC_PrecLand_config.h>
 #include <AP_Follow/AP_Follow_config.h>
+#include <AP_MKS_Servo42C/AP_MKS_Servo42C.h>
 #include <AP_ExternalControl/AP_ExternalControl_config.h>
 #if AP_EXTERNAL_CONTROL_ENABLED
 #include "AP_ExternalControl_Rover.h"
@@ -287,6 +287,7 @@ private:
     void update_logging2(void);
     void one_second_loop(void);
     void update_current_mode(void);
+    
 
     // balance_bot.cpp
     void balancebot_pitch_control(float &throttle);

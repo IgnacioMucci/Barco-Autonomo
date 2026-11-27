@@ -18,7 +18,7 @@ void Rover::init_ardupilot()
 #endif
 
     g2.windvane.init(serial_manager);
-
+    // MKS SERVO42C: primer y segundo puerto con SERIALx_PROTOCOL = 51
     for (uint8_t i = 0; i < ARRAY_SIZE(mks_servo); i++) {
     mks_servo[i].init(serial_manager, i);
 }
